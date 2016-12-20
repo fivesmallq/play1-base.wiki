@@ -2,10 +2,16 @@
  * [Overview]()
  * [Request]()
  * [Interceptor]()
+   * [APIRateLimiter]()
+   * [APIRequestWrapper]()
+   * [APIResponseWrapper]()
+   * [ExceptionCatcher]()
+   * [Gzip]()
+   * [RequestLog]()
+   * [Secure]()
  * [Validation]()
  * [DTO]()
  * [Response]()
-   * [Gzip]()
  * [Auth]()
 
 # Jongo
